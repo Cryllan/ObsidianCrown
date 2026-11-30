@@ -827,6 +827,13 @@
                 transition: none !important;
             }
         }
+            .business-email {
+            color: var(--light-gold);
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+        .business-email:hover { text-decoration: underline; }
+        .business-email-button { margin-top: 18px; }
     </style>
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
 <style>.brand-mark,.placeholder-mark{object-fit:contain;display:block;flex-shrink:0}</style>
@@ -898,7 +905,7 @@
                 </p>
 
                 <div class="hero-actions">
-                    <a href="/contact" class="button">
+                    <a href="mailto:businessinquiries@obsidiancrown.org?subject=Business%20Inquiry%20-%20Obsidian%20Crown" class="button">
                         Business Inquiries ↗
                     </a>
 
@@ -1255,9 +1262,10 @@
                         Obsidian Crown.
                     </p>
 
-                    <span class="contact-note">
-                        Discord: <span style="font-family: Consolas, monospace; font-variant-numeric: slashed-zero;">Gryph0n</span> — <a href="/contact" class="text-link">Contact us ↗</a>
-                    </span>
+                    <div class="contact-note">
+                        <a class="business-email" href="mailto:businessinquiries@obsidiancrown.org?subject=Business%20Inquiry%20-%20Obsidian%20Crown">businessinquiries@obsidiancrown.org</a>
+                    </div>
+                    <a href="mailto:businessinquiries@obsidiancrown.org?subject=Business%20Inquiry%20-%20Obsidian%20Crown" class="button button-outline business-email-button">Send an Email ↗</a>
 
                 </article>
 
