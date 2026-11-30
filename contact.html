@@ -961,6 +961,24 @@
                 transform: none;
             }
         }
+        .discord-contacts {
+            display: grid;
+            gap: 16px;
+            max-width: 850px;
+            margin-inline: auto;
+        }
+        .discord-contacts .discord-card {
+            width: 100%;
+            margin: 0;
+        }
+        .discord-contacts .discord-username {
+            font-family: Consolas, "Courier New", monospace;
+            font-size: clamp(20px, 3vw, 32px);
+            font-variant-numeric: slashed-zero;
+            overflow-wrap: anywhere;
+        }
+        .discord-contacts .copy-contact { flex-shrink: 0; }
+        .discord-open { display: flex; justify-content: center; margin-top: 24px; }
     </style>
 </head>
 
@@ -1267,81 +1285,66 @@
 
                 </div>
 
-                <div class="discord-card">
-
-                    <div class="discord-identity">
-
-                        <div class="discord-icon">
-
-                            <svg aria-hidden="true">
-                                <use href="#discord-symbol"></use>
-                            </svg>
-
+                <div class="discord-contacts">
+                    <div class="discord-card">
+                        <div class="discord-identity">
+                            <div class="discord-icon">
+                                <svg aria-hidden="true"><use href="#discord-symbol"></use></svg>
+                            </div>
+                            <div>
+                                <span class="discord-label">Discord Username</span>
+                                <span class="discord-username">gryph0n</span>
+                                <span class="discord-caption">Obsidian Crown — Direct Contact</span>
+                            </div>
                         </div>
-
-                        <div>
-
-                            <span class="discord-label">
-                                Discord Username
-                            </span>
-
-                            <span
-                                class="discord-username"
-                                id="discordUsername"
-                            >
-                                gryph0n
-                            </span>
-
-                            <span class="discord-caption">
-                                Obsidian Crown — Direct Contact
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="contact-actions">
-
-                        <button
-                            class="button"
-                            id="copyUsername"
-                            type="button"
-                        >
-                            <svg aria-hidden="true">
-                                <use href="#copy-symbol"></use>
-                            </svg>
-
-                            <span id="copyButtonText">
-                                Copy Username
-                            </span>
+                        <button class="button copy-contact" type="button" data-username="gryph0n" aria-label="Copy Discord username gryph0n">
+                            <svg aria-hidden="true"><use href="#copy-symbol"></use></svg>
+                            <span>Copy Username</span>
                         </button>
-
-                        <a
-                            class="button button-outline"
-                            href="https://discord.com/channels/@me"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Open Discord
-
-                            <svg aria-hidden="true">
-                                <use href="#arrow-symbol"></use>
-                            </svg>
-                        </a>
-
                     </div>
-
+                    <div class="discord-card">
+                        <div class="discord-identity">
+                            <div class="discord-icon">
+                                <svg aria-hidden="true"><use href="#discord-symbol"></use></svg>
+                            </div>
+                            <div>
+                                <span class="discord-label">Discord Username</span>
+                                <span class="discord-username">foxmonx</span>
+                                <span class="discord-caption">Obsidian Crown — Direct Contact</span>
+                            </div>
+                        </div>
+                        <button class="button copy-contact" type="button" data-username="foxmonx" aria-label="Copy Discord username foxmonx">
+                            <svg aria-hidden="true"><use href="#copy-symbol"></use></svg>
+                            <span>Copy Username</span>
+                        </button>
+                    </div>
+                    <div class="discord-card">
+                        <div class="discord-identity">
+                            <div class="discord-icon">
+                                <svg aria-hidden="true"><use href="#discord-symbol"></use></svg>
+                            </div>
+                            <div>
+                                <span class="discord-label">Discord Username</span>
+                                <span class="discord-username">robin9799</span>
+                                <span class="discord-caption">Obsidian Crown — Direct Contact</span>
+                            </div>
+                        </div>
+                        <button class="button copy-contact" type="button" data-username="robin9799" aria-label="Copy Discord username robin9799">
+                            <svg aria-hidden="true"><use href="#copy-symbol"></use></svg>
+                            <span>Copy Username</span>
+                        </button>
+                    </div>
                 </div>
-
-                <p
-                    class="copy-feedback"
-                    id="copyFeedback"
-                    role="status"
-                    aria-live="polite"
-                ></p>
+                <div class="discord-open">
+                    <a class="button button-outline" href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">
+                        Open Discord
+                        <svg aria-hidden="true"><use href="#arrow-symbol"></use></svg>
+                    </a>
+                </div>
+                <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
 
                 <p class="contact-instructions">
-                    Copy the username above, open Discord and
+                    Choose one of our contacts above, copy their username, open Discord and
                     send a friend request using the Add Friend
                     feature. Please include a brief introduction
                     and the purpose of your inquiry when initiating
@@ -1607,67 +1610,36 @@
                 }
             });
 
-            const usernameElement =
-                document.getElementById("discordUsername");
-
-            const copyButton =
-                document.getElementById("copyUsername");
-
-            const copyButtonText =
-                document.getElementById("copyButtonText");
-
-            const copyFeedback =
-                document.getElementById("copyFeedback");
-
+            const copyFeedback = document.getElementById("copyFeedback");
             let feedbackTimer;
+            let activeButton;
 
-            function resetCopyFeedback() {
-                window.clearTimeout(feedbackTimer);
-
-                feedbackTimer = window.setTimeout(() => {
-                    copyButtonText.textContent = "Copy Username";
-                    copyFeedback.textContent = "";
-                }, 4000);
-            }
-
-            copyButton.addEventListener("click", async () => {
-                const username =
-                    usernameElement.textContent.trim();
-
-                try {
-                    if (
-                        !navigator.clipboard ||
-                        !window.isSecureContext
-                    ) {
-                        throw new Error("Clipboard unavailable");
+            document.querySelectorAll(".copy-contact").forEach(button => {
+                button.addEventListener("click", async () => {
+                    const username = button.dataset.username;
+                    const label = button.querySelector("span");
+                    window.clearTimeout(feedbackTimer);
+                    if (activeButton) activeButton.querySelector("span").textContent = "Copy Username";
+                    activeButton = button;
+                    try {
+                        await navigator.clipboard.writeText(username);
+                        label.textContent = "Copied";
+                        copyFeedback.textContent = username + " copied to clipboard.";
+                    } catch {
+                        const selection = window.getSelection();
+                        if (selection) {
+                            const range = document.createRange();
+                            range.selectNodeContents(button.closest(".discord-card").querySelector(".discord-username"));
+                            selection.removeAllRanges();
+                            selection.addRange(range);
+                        }
+                        copyFeedback.textContent = "Please copy " + username + " manually.";
                     }
-
-                    await navigator.clipboard.writeText(username);
-
-                    copyButtonText.textContent = "Copied";
-
-                    copyFeedback.textContent =
-                        "Discord username copied to clipboard.";
-
-                } catch {
-                    const selection = window.getSelection();
-
-                    if (selection) {
-                        const range = document.createRange();
-
-                        range.selectNodeContents(usernameElement);
-
-                        selection.removeAllRanges();
-                        selection.addRange(range);
-                    }
-
-                    copyButtonText.textContent = "Copy Username";
-
-                    copyFeedback.textContent =
-                        "Please copy the displayed username manually.";
-                }
-
-                resetCopyFeedback();
+                    feedbackTimer = window.setTimeout(() => {
+                        label.textContent = "Copy Username";
+                        copyFeedback.textContent = "";
+                    }, 4000);
+                });
             });
 
             const reducedMotion = window.matchMedia(
