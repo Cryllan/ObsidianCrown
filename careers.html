@@ -375,7 +375,8 @@ p {
 
 .discord-username {
     display: block;
-    font: 500 43px/1.1 var(--serif);
+    font: 500 clamp(20px, 4vw, 32px)/1.1 Consolas, "Courier New", monospace;
+    overflow-wrap: anywhere;
     color: var(--ivory);
     user-select: all;
 }
@@ -546,7 +547,7 @@ footer {
 
     .application-panel { padding: 22px; }
     .contact-method { padding: 18px; gap: 15px; }
-    .discord-username { font-size: 36px; }
+    .discord-username { font-size: 24px; }
     .footer-bottom { flex-direction: column; }
 }
 
@@ -743,6 +744,22 @@ footer {
                         <a class="button button-outline" href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">Open Discord ↗</a>
                     </div>
 
+                    <div class="contact-method">
+                        <div class="discord-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#discord"/></svg>
+                        </div>
+
+                        <div>
+                            <span class="discord-label">Discord Username</span>
+                            <span class="discord-username" id="discordUsernameFox">foxmonx</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-actions">
+                        <button class="button" id="copyUsernameFox">Copy Username</button>
+                        <a class="button button-outline" href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">Open Discord ↗</a>
+                    </div>
+
                     <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
 
                     <div class="application-notice">
@@ -783,7 +800,7 @@ Thank you for your consideration.</div>
             <div>
                 <details>
                     <summary>How do I apply?</summary>
-                    <p>Contact gryph0n directly through Discord with your introduction, relevant experience and portfolio.</p>
+                    <p>Contact gryph0n or foxmonx directly through Discord with your introduction, relevant experience and portfolio.</p>
                 </details>
 
                 <details>
@@ -813,7 +830,7 @@ Thank you for your consideration.</div>
 
                 <details>
                     <summary>What about business inquiries?</summary>
-                    <p>Business proposals, partnerships and commercial opportunities can be directed to the same Discord account. Visit our <a href="/contact">Contact page</a> for further information.</p>
+                    <p>Business proposals, partnerships and commercial opportunities can be directed to <a href="mailto:businessinquiries@obsidiancrown.org">businessinquiries@obsidiancrown.org</a>. Visit our <a href="/contact">Contact page</a> for further information.</p>
                 </details>
             </div>
         </div>
@@ -894,6 +911,9 @@ let feedbackTimer;
 
 async function copyContent(element, button, originalLabel, successMessage) {
     clearTimeout(feedbackTimer);
+    document.getElementById("copyUsername").textContent = "Copy Username";
+    document.getElementById("copyUsernameFox").textContent = "Copy Username";
+    document.getElementById("copyTemplate").textContent = "Copy Introduction Template";
 
     try {
         await navigator.clipboard.writeText(element.textContent.trim());
@@ -914,6 +934,7 @@ async function copyContent(element, button, originalLabel, successMessage) {
 
     feedbackTimer = setTimeout(() => {
         document.getElementById("copyUsername").textContent = "Copy Username";
+        document.getElementById("copyUsernameFox").textContent = "Copy Username";
         document.getElementById("copyTemplate").textContent = "Copy Introduction Template";
         copyFeedback.textContent = "";
     }, 4000);
@@ -926,6 +947,10 @@ document.getElementById("copyUsername").addEventListener("click", event => {
         "Copy Username",
         "Discord username copied."
     );
+});
+
+document.getElementById("copyUsernameFox").addEventListener("click", event => {
+    copyContent(document.getElementById("discordUsernameFox"), event.currentTarget, "Copy Username", "foxmonx copied to clipboard.");
 });
 
 document.getElementById("copyTemplate").addEventListener("click", event => {
