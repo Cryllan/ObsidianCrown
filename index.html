@@ -711,7 +711,7 @@
             }
         }
 
-        @media (max-width: 800px) {
+        @media (max-width: 950px) {
             .navbar {
                 min-height: 80px;
             }
@@ -834,7 +834,19 @@
         }
         .business-email:hover { text-decoration: underline; }
         .business-email-button { margin-top: 18px; }
-    </style>
+    
+.nav-partners { display:inline-flex; align-items:center; gap:7px; }
+.nav-partners img { flex-shrink:0; }
+.navigation a[aria-current="page"] { color:var(--light-gold); }
+.partner-hero { padding:160px 0 65px; background:radial-gradient(ellipse at 85% 20%,#30281C,transparent 60%); border-bottom:1px solid var(--border); }
+.partner-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:28px; margin-top:40px; }
+.partner-card { max-width:720px; background:var(--carbon); border:1px solid var(--border); padding:36px; }
+.partner-art { display:grid; place-items:center; min-height:200px; background:radial-gradient(ellipse,#28241D,#101010); border:1px solid var(--border); margin-bottom:30px; }
+.partner-art img { width:100px; height:100px; }
+.partner-card h3 { font-size:48px; line-height:1.1; margin:14px 0; }
+.partner-card p { color:var(--muted); margin-bottom:25px; }
+@media(max-width:800px){.partner-hero{padding:130px 0 50px}.partner-card{padding:24px}}
+</style>
 <link rel="icon" type="image/svg+xml" href="/logo.svg">
 <style>.brand-mark,.placeholder-mark{object-fit:contain;display:block;flex-shrink:0}</style>
 </head>
@@ -877,6 +889,7 @@
             <a href="#home" aria-current="page">Home</a>
             <a href="#studio">The Studio</a>
             <a href="/games">Experiences</a>
+            <a href="/partners" class="nav-partners"><img src="/partners.svg" alt="" width="17" height="17">Partners</a>
             <a href="/contact">Contact</a>
             <a href="careers.html" class="nav-careers">Careers ↗</a>
         </nav>
@@ -1380,7 +1393,7 @@
     });
 
     window.addEventListener("resize", () => {
-        if (window.innerWidth > 800) {
+        if (window.innerWidth > 950) {
             closeMenu();
         }
     });
@@ -1391,7 +1404,7 @@
 
 <noscript>
     <style>
-        @media (max-width: 800px) {
+        @media (max-width: 950px) {
             header {
                 position: relative;
             }
