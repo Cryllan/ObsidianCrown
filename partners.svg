@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Obsidian Crown Partner crest">
+<defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#E8D6B2"/><stop offset="1" stop-color="#A58B60"/></linearGradient><g id="laurel" fill="#BCA783"><path d="M65 103Q39 66 76 22" fill="none" stroke="#BCA783" stroke-width="2.5"/><path d="M56 91Q30 88 32 70Q51 71 56 91M49 72Q28 62 38 47Q53 53 49 72M54 51Q40 36 52 25Q65 36 54 51M65 34Q61 17 77 12Q82 27 65 34M55 84Q73 79 70 62Q53 65 55 84M53 63Q72 60 72 44Q56 45 53 63M63 43Q81 42 84 27Q68 26 63 43"/></g></defs>
+<use href="#laurel"/><use href="#laurel" transform="translate(240 0) scale(-1 1)"/>
+<g stroke="#D9C7A6" stroke-width="1.5" stroke-linejoin="round"><path d="M88 35L105 49L120 20L135 49L152 35L142 69H98Z" fill="url(#gold)"/><path d="M98 75H142L138 81H102Z" fill="#BCA783"/></g>
+<text x="120" y="99" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" letter-spacing="1.3" fill="#D9C7A6">OBSIDIAN CROWN</text>
+<path d="M34 130L7 143L24 153L8 174L57 156V130ZM206 130L233 143L216 153L232 174L183 156V130Z" fill="#8C744D"/>
+<path d="M34 143L57 156V137ZM206 143L183 156V137Z" fill="#59462D"/>
+<path d="M34 112Q120 100 206 112V151Q120 139 34 151Z" fill="url(#gold)"/>
+<text x="120" y="137" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="3" fill="#17130E">PARTNER</text>
+</svg>
