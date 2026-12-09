@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0C0C0D">
+    <meta name="description" content="Discover the partners of Obsidian Crown and explore partnership opportunities.">
+
+    <title>Partners — Obsidian Crown</title>
+
+    <link rel="canonical" href="https://obsidiancrown.org/partners">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    
+
+    <style>
+        :root {
+            --black: #0C0C0D;
+            --carbon: #141414;
+            --gold: #BCA783;
+            --light-gold: #D9C7A6;
+            --ivory: #EDE9E1;
+            --muted: #A39F97;
+            --border: rgba(188,167,131,.18);
+            --heading: "Cormorant Garamond", Georgia, serif;
+            --body: "Manrope", Arial, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 110px;
+        }
+
+        body {
+            background: var(--black);
+            color: var(--ivory);
+            font-family: var(--body);
+            font-size: 15px;
+            line-height: 1.85;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        ::selection {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        svg {
+            display: block;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--heading);
+            font-weight: 500;
+        }
+
+        .container {
+            width: min(1320px, 88%);
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 30px;
+            height: 1px;
+            background: currentColor;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            min-height: 52px;
+            padding: 15px 26px;
+            border: 1px solid var(--gold);
+            background: var(--gold);
+            color: var(--black);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: .25s;
+        }
+
+        .button:hover {
+            background: var(--light-gold);
+            transform: translateY(-2px);
+        }
+
+        .button-outline {
+            background: transparent;
+            border-color: var(--border);
+            color: var(--gold);
+        }
+
+        .button-outline:hover {
+            background: var(--gold);
+            color: var(--black);
+        }
+
+        header {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 100;
+            background: rgba(12,12,13,.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 94px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand-mark {
+            width: 43px;
+            height: 43px;
+            flex-shrink: 0;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .brand-name {
+            font-family: var(--heading);
+            font-size: 25px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            white-space: nowrap;
+        }
+
+        .brand-subtitle {
+            margin-top: 6px;
+            color: var(--gold);
+            font-size: 8px;
+            letter-spacing: 3px;
+        }
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .navigation a {
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: color .2s;
+        }
+
+        .navigation a:hover {
+            color: var(--light-gold);
+        }
+
+        .navigation .nav-careers {
+            background: var(--gold);
+            color: var(--black);
+            padding: 12px 24px;
+        }
+
+        .navigation .nav-careers:hover {
+            background: var(--light-gold);
+            color: var(--black);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 0;
+            color: var(--gold);
+            padding: 10px;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 25px;
+            height: 1px;
+            margin: 6px 0;
+            background: currentColor;
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            min-height: 850px;
+            display: flex;
+            align-items: center;
+            padding: 170px 0 100px;
+            background:
+                radial-gradient(
+                    ellipse at 78% 45%,
+                    #30281C 0%,
+                    #171511 30%,
+                    #0C0C0D 65%
+                );
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .hero h1 {
+            font-size: clamp(70px, 8vw, 120px);
+            line-height: .91;
+            letter-spacing: -3px;
+            margin: 30px 0;
+        }
+
+        .hero h1 em {
+            color: var(--gold);
+            font-weight: 400;
+        }
+
+        .hero p {
+            color: var(--muted);
+            max-width: 560px;
+            font-size: 15px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .hero-art {
+            position: relative;
+            aspect-ratio: 1;
+            display: grid;
+            place-items: center;
+        }
+
+        .hero-ring {
+            position: absolute;
+            inset: 0;
+            border: 1px solid rgba(188,167,131,.12);
+            border-radius: 50%;
+        }
+
+        .hero-ring:nth-child(2) {
+            inset: 8%;
+        }
+
+        .hero-ring:nth-child(3) {
+            inset: 16%;
+        }
+
+        .hero-crown {
+            width: 76%;
+            filter: drop-shadow(0 25px 35px rgba(0,0,0,.55));
+            animation: float 7s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        .hero-caption {
+            position: absolute;
+            bottom: -10px;
+            color: var(--gold);
+            font-size: 9px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .identity-strip {
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: #101010;
+        }
+
+        .identity-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .identity-item {
+            padding: 27px 15px;
+            text-align: center;
+            color: var(--gold);
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .identity-item + .identity-item {
+            border-left: 1px solid var(--border);
+        }
+
+        .section {
+            padding: 115px 0;
+        }
+
+        .section-title {
+            font-size: clamp(48px, 5.5vw, 82px);
+            line-height: 1.05;
+            margin: 20px 0 28px;
+        }
+
+        .section-title em {
+            color: var(--gold);
+            font-weight: 400;
+        }
+
+        .studio-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: start;
+            gap: 100px;
+        }
+
+        .studio-copy p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .manifesto {
+            margin-top: 65px;
+            padding: 35px 0 35px 30px;
+            border-left: 1px solid var(--gold);
+        }
+
+        .manifesto p {
+            font-family: var(--heading);
+            color: var(--light-gold);
+            font-size: clamp(28px, 3vw, 42px);
+            font-style: italic;
+            line-height: 1.25;
+        }
+
+        .experiences {
+            background: #111111;
+            border-block: 1px solid var(--border);
+        }
+
+        .section-intro {
+            max-width: 650px;
+            color: var(--muted);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            margin-top: 55px;
+        }
+
+        .experience-card {
+            background: var(--carbon);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: border-color .3s;
+        }
+
+        .experience-card:hover {
+            border-color: var(--gold);
+        }
+
+        .art-placeholder {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    #28241D,
+                    #171614 50%,
+                    #101010
+                );
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            overflow: hidden;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .art-placeholder::before {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(188,167,131,.12);
+            pointer-events: none;
+        }
+
+        .placeholder-mark {
+            width: 65px;
+            height: 65px;
+            opacity: .55;
+        }
+
+        .placeholder-text {
+            color: var(--gold);
+            font-size: 9px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .future-mark {
+            font-family: var(--heading);
+            font-size: 100px;
+            color: rgba(188,167,131,.45);
+            line-height: 1;
+        }
+
+        .experience-content {
+            padding: 32px;
+        }
+
+        .experience-category {
+            color: var(--gold);
+            font-size: 9px;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+        }
+
+        .experience-content h3 {
+            font-size: clamp(32px, 3.4vw, 46px);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .experience-content p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .experience-footer {
+            margin-top: 28px;
+            padding-top: 23px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .project-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--gold);
+            font-size: 9px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .project-status::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--gold);
+        }
+
+        .text-link {
+            color: var(--light-gold);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .text-link:hover {
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            padding: 35px 28px;
+            border: 1px solid var(--border);
+        }
+
+        .value-number {
+            font-family: var(--heading);
+            font-style: italic;
+            font-size: 35px;
+            color: var(--gold);
+        }
+
+        .value-card h3 {
+            font-size: 37px;
+            margin: 15px 0;
+        }
+
+        .value-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .careers {
+            background: #E6E0D5;
+            color: #191815;
+        }
+
+        .careers .eyebrow {
+            color: #776548;
+        }
+
+        .careers .section-title em {
+            color: #89734F;
+        }
+
+        .careers-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .careers-copy p {
+            color: #686258;
+            margin-bottom: 22px;
+        }
+
+        .careers .button {
+            background: #191815;
+            color: var(--ivory);
+            border-color: #191815;
+        }
+
+        .careers .button:hover {
+            background: #3B3428;
+        }
+
+        .departments {
+            margin-top: 30px;
+            border-top: 1px solid rgba(25,24,21,.18);
+        }
+
+        .department {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(25,24,21,.18);
+            font-size: 13px;
+        }
+
+        .department span:last-child {
+            color: #89734F;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .contact-card {
+            padding: 35px;
+            border: 1px solid var(--border);
+        }
+
+        .contact-card h3 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .contact-note {
+            color: var(--gold);
+            font-size: 11px;
+        }
+
+        footer {
+            padding: 65px 0 25px;
+            background: #090909;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+        }
+
+        .footer-description {
+            color: var(--muted);
+            font-size: 13px;
+            max-width: 350px;
+            margin-top: 22px;
+        }
+
+        .footer-column h3 {
+            font-family: var(--body);
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .footer-column a {
+            display: block;
+            width: fit-content;
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+
+        .footer-column a:hover {
+            color: var(--light-gold);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-top: 1px solid var(--border);
+            margin-top: 50px;
+            padding-top: 25px;
+            font-size: 10px;
+            color: var(--muted);
+        }
+
+        .footer-motto {
+            color: var(--gold);
+            font-family: var(--heading);
+            font-size: 17px;
+            font-style: italic;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 5px;
+        }
+
+        @media (max-width: 1050px) {
+            .navigation {
+                gap: 20px;
+            }
+
+            .studio-grid,
+            .careers-grid {
+                gap: 45px;
+            }
+
+            .hero {
+                min-height: 750px;
+            }
+        }
+
+        @media (max-width: 950px) {
+            .navbar {
+                min-height: 80px;
+            }
+
+            .brand-mark {
+                width: 35px;
+                height: 35px;
+            }
+
+            .brand-name {
+                font-size: 22px;
+            }
+
+            .brand-subtitle {
+                font-size: 7px;
+                letter-spacing: 2px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .navigation {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                align-items: stretch;
+                background: var(--black);
+                border-bottom: 1px solid var(--border);
+                padding: 30px 6%;
+                gap: 22px;
+            }
+
+            .navigation.open {
+                display: flex;
+            }
+
+            .navigation .nav-careers {
+                text-align: center;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 140px 0 70px;
+            }
+
+            .hero-grid,
+            .studio-grid,
+            .experience-grid,
+            .careers-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: clamp(60px, 12vw, 90px);
+                letter-spacing: -2px;
+            }
+
+            .hero-art {
+                width: min(100%, 420px);
+                margin: 20px auto;
+            }
+
+            .section {
+                padding: 75px 0;
+            }
+
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px;
+            }
+
+            .footer-brand {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 450px) {
+            .identity-item {
+                font-size: 8px;
+                letter-spacing: 1px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+            }
+
+            .experience-content,
+            .contact-card {
+                padding: 25px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+            .business-email {
+            color: var(--light-gold);
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+        .business-email:hover { text-decoration: underline; }
+        .business-email-button { margin-top: 18px; }
+    
+.nav-partners { display:inline-flex; align-items:center; gap:7px; }
+.nav-partners img { flex-shrink:0; }
+.navigation a[aria-current="page"] { color:var(--light-gold); }
+.partner-hero { padding:160px 0 65px; background:radial-gradient(ellipse at 85% 20%,#30281C,transparent 60%); border-bottom:1px solid var(--border); }
+.partner-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:28px; margin-top:40px; }
+.partner-card { max-width:720px; background:var(--carbon); border:1px solid var(--border); padding:36px; }
+.partner-art { display:grid; place-items:center; min-height:200px; background:radial-gradient(ellipse,#28241D,#101010); border:1px solid var(--border); margin-bottom:30px; }
+.partner-art img { width:100px; height:100px; }
+.partner-card h3 { font-size:48px; line-height:1.1; margin:14px 0; }
+.partner-card p { color:var(--muted); margin-bottom:25px; }
+@media(max-width:800px){.partner-hero{padding:130px 0 50px}.partner-card{padding:24px}}
+</style>
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<style>.brand-mark,.placeholder-mark{object-fit:contain;display:block;flex-shrink:0}</style>
+</head>
+
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="crown-logo" viewBox="0 0 64 64">
+        <path d="M5 15L19 29L32 5L45 29L59 15L49 47H15Z"
+              fill="none" stroke="#BCA783" stroke-width="2"/>
+        <path d="M32 5V47M19 29L32 47L45 29M5 15L15 47M59 15L49 47"
+              fill="none" stroke="#BCA783" stroke-width="1.3"/>
+        <path d="M15 52H49L45 57H19Z" fill="#BCA783"/>
+    </symbol>
+</svg>
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="Obsidian Crown home">
+            <img src="/logo.svg" class="brand-mark" alt="" width="48" height="48">
+
+            <div class="brand-text">
+                <span class="brand-name">Obsidian Crown</span>
+                <span class="brand-subtitle">GAME DEVELOPMENT STUDIO</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-controls="navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="navigation" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/#studio">The Studio</a>
+            <a href="/games">Experiences</a>
+            <a href="/partners" class="nav-partners" aria-current="page"><img src="/partners.svg" alt="" width="17" height="17">Partners</a>
+            <a href="/contact">Contact</a>
+            <a href="careers.html" class="nav-careers">Careers ↗</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+<section class="partner-hero"><div class="container"><span class="eyebrow">Our Partnerships</span><h1 class="section-title">Ambition through <em>collaboration.</em></h1><p class="section-intro">Discover the partners of Obsidian Crown.</p></div></section>
+<section class="section"><div class="container"><span class="eyebrow">Our Current Partners</span><h2 class="section-title">Shared <em>ambition.</em></h2><div class="partner-grid"><article class="partner-card"><div class="partner-art"><img src="/partners.svg" alt="" width="100" height="100"></div><span class="project-status">Current Partner</span><h3>Prestige</h3><p>Connect with Prestige through their Discord community.</p><a class="button" href="https://discord.gg/CKs8ZwZz" target="_blank" rel="noopener noreferrer">Join Discord ↗</a></article></div></div></section>
+<section class="section experiences"><div class="container"><span class="eyebrow">Partner with us</span><h2 class="section-title">Begin a <em>conversation.</em></h2><p class="section-intro">For partnership inquiries, contact Obsidian Crown directly.</p><div class="hero-actions"><a class="button" href="mailto:businessinquiries@obsidiancrown.org?subject=Partnership%20Inquiry%20-%20Obsidian%20Crown">Partnership Inquiries ↗</a></div></div></section>
+</main>
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand">
+                    <img src="/logo.svg" class="brand-mark" alt="" width="48" height="48">
+
+                    <div class="brand-text">
+                        <span class="brand-name">Obsidian Crown</span>
+                        <span class="brand-subtitle">GAME DEVELOPMENT STUDIO</span>
+                    </div>
+                </a>
+
+                <p class="footer-description">
+                    An independent game development studio dedicated
+                    to creativity, craftsmanship, and excellence in
+                    interactive entertainment.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>The Studio</h3>
+                <a href="/">Home</a>
+                <a href="/#studio">About Us</a>
+                <a href="/games">Experiences</a>
+                <a href="careers.html">Careers</a>
+                <a href="/contact">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Legal & Information</h3>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="privacy.html#rights">Privacy Rights</a>
+                <a href="privacy.html#contact">Privacy Contact</a>
+                <a href="careers.html#applications">Portfolio Submissions</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>
+                &copy; <span id="year">2026</span>
+                Obsidian Crown. All rights reserved.
+            </span>
+
+            <span class="footer-motto">
+                Excellence in creation. Ambition without limits.
+            </span>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("navigation");
+
+    function closeMenu() {
+        navigation.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    }
+
+    menuToggle.addEventListener("click", () => {
+        const open = navigation.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener("click", event => {
+        if (!event.target.closest("header")) {
+            closeMenu();
+        }
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 950) {
+            closeMenu();
+        }
+    });
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+<noscript>
+    <style>
+        @media (max-width: 950px) {
+            header {
+                position: relative;
+            }
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .navigation {
+                display: flex;
+                position: static;
+                width: 100%;
+            }
+
+            .menu-toggle {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 60px;
+            }
+        }
+    </style>
+</noscript>
+
+</body>
+</html>
