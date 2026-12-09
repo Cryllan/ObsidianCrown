@@ -842,7 +842,7 @@
 .partner-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr)); gap:28px; margin-top:40px; }
 .partner-card { max-width:720px; background:var(--carbon); border:1px solid var(--border); padding:36px; }
 .partner-art { display:grid; place-items:center; min-height:200px; background:radial-gradient(ellipse,#28241D,#101010); border:1px solid var(--border); margin-bottom:30px; }
-.partner-art img { width:100px; height:100px; }
+.partner-art > svg { display:block; width:min(85%, 240px); height:auto; margin:16px auto; }
 .partner-card h3 { font-size:48px; line-height:1.1; margin:14px 0; }
 .partner-card p { color:var(--muted); margin-bottom:25px; }
 @media(max-width:800px){.partner-hero{padding:130px 0 50px}.partner-card{padding:24px}}
@@ -889,7 +889,7 @@
             <a href="/">Home</a>
             <a href="/#studio">The Studio</a>
             <a href="/games">Experiences</a>
-            <a href="/partners" class="nav-partners" aria-current="page"><img src="/partners.svg" alt="" width="17" height="17">Partners</a>
+            <a href="/partners" class="nav-partners" aria-current="page"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 6L8 10L12 3L16 10L21 6L18 17H6Z M7 19H17L16 21H8Z" fill="currentColor"/></svg>Partners</a>
             <a href="/contact">Contact</a>
             <a href="careers.html" class="nav-careers">Careers ↗</a>
         </nav>
@@ -899,7 +899,16 @@
 
 <main>
 <section class="partner-hero"><div class="container"><span class="eyebrow">Our Partnerships</span><h1 class="section-title">Ambition through <em>collaboration.</em></h1><p class="section-intro">Discover the partners of Obsidian Crown.</p></div></section>
-<section class="section"><div class="container"><span class="eyebrow">Our Current Partners</span><h2 class="section-title">Shared <em>ambition.</em></h2><div class="partner-grid"><article class="partner-card"><div class="partner-art"><img src="/partners.svg" alt="" width="100" height="100"></div><span class="project-status">Current Partner</span><h3>Prestige</h3><p>Connect with Prestige through their Discord community.</p><a class="button" href="https://discord.gg/CKs8ZwZz" target="_blank" rel="noopener noreferrer">Join Discord ↗</a></article></div></div></section>
+<section class="section"><div class="container"><span class="eyebrow">Our Current Partners</span><h2 class="section-title">Shared <em>ambition.</em></h2><div class="partner-grid"><article class="partner-card"><div class="partner-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Obsidian Crown Partner crest">
+<defs><linearGradient id="partnerCrestGold" x2="0" y2="1"><stop stop-color="#E8D6B2"/><stop offset="1" stop-color="#A58B60"/></linearGradient><g id="partnerCrestLaurel" fill="#BCA783"><path d="M65 103Q39 66 76 22" fill="none" stroke="#BCA783" stroke-width="2.5"/><path d="M56 91Q30 88 32 70Q51 71 56 91M49 72Q28 62 38 47Q53 53 49 72M54 51Q40 36 52 25Q65 36 54 51M65 34Q61 17 77 12Q82 27 65 34M55 84Q73 79 70 62Q53 65 55 84M53 63Q72 60 72 44Q56 45 53 63M63 43Q81 42 84 27Q68 26 63 43"/></g></defs>
+<use href="#partnerCrestLaurel"/><use href="#partnerCrestLaurel" transform="translate(240 0) scale(-1 1)"/>
+<g stroke="#D9C7A6" stroke-width="1.5" stroke-linejoin="round"><path d="M88 35L105 49L120 20L135 49L152 35L142 69H98Z" fill="url(#partnerCrestGold)"/><path d="M98 75H142L138 81H102Z" fill="#BCA783"/></g>
+<text x="120" y="99" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" letter-spacing="1.3" fill="#D9C7A6">OBSIDIAN CROWN</text>
+<path d="M34 130L7 143L24 153L8 174L57 156V130ZM206 130L233 143L216 153L232 174L183 156V130Z" fill="#8C744D"/>
+<path d="M34 143L57 156V137ZM206 143L183 156V137Z" fill="#59462D"/>
+<path d="M34 112Q120 100 206 112V151Q120 139 34 151Z" fill="url(#partnerCrestGold)"/>
+<text x="120" y="137" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="3" fill="#17130E">PARTNER</text>
+</svg></div><span class="project-status">Current Partner</span><h3>Prestige</h3><p>Connect with Prestige through their Discord community.</p><a class="button" href="https://discord.gg/CKs8ZwZz" target="_blank" rel="noopener noreferrer">Join Discord ↗</a></article></div></div></section>
 <section class="section experiences"><div class="container"><span class="eyebrow">Partner with us</span><h2 class="section-title">Begin a <em>conversation.</em></h2><p class="section-intro">For partnership inquiries, contact Obsidian Crown directly.</p><div class="hero-actions"><a class="button" href="mailto:businessinquiries@obsidiancrown.org?subject=Partnership%20Inquiry%20-%20Obsidian%20Crown">Partnership Inquiries ↗</a></div></div></section>
 </main>
 
